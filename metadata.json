@@ -1,0 +1,6 @@
+{
+  "name": "UMBIKKO",
+  "description": "Kinetic love symbol and UMBIKKO moving text animation website.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
